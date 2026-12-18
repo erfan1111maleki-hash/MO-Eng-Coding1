@@ -46,7 +46,6 @@ jobs:
             dist/*.exe
 
       - name: Publish release
-        if: github.ref == 'refs/heads/main'  github.ref == 'refs/heads/master'  startsWith(github.ref, 'refs/tags/v')
         shell: pwsh
         env:
           GH_TOKEN: ${{ github.token }}
